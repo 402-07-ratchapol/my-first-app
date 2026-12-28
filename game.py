@@ -147,7 +147,7 @@ if not st.session_state.game_over:
         st.info(q["data"])
         st.write("จงหาพื้นที่ของรูปทรงนี้")
         st.markdown("</div>", unsafe_allow_html=True)
-            
+
     with col2:
         st.markdown('<div class="panel">', unsafe_allow_html=True)
         st.subheader("🧮 2. ตอบคำถาม")
